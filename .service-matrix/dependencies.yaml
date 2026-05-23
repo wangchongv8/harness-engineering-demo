@@ -1,0 +1,36 @@
+# 服务矩阵 —— 单一真相源
+# 路径从不硬编码，用占位符，跨机器、跨账号无缝迁移
+
+workspace: ".."
+business_repo: "business"
+idl_repo: "idl"
+default_team: "hello-team"
+
+teams:
+  hello-team:
+    business_repo: "business"
+    idl_repo: "idl"
+
+modules:
+  hello:
+    team: hello-team
+    name: 示例核心域
+
+services:
+  hello-service:
+    module: hello
+    repo_path: "{business-repo}/hello-service"
+    idl_required: true
+    description: "Hello World 核心服务，提供问候 API"
+
+  greet-service:
+    module: hello
+    repo_path: "{business-repo}/greet-service"
+    idl_required: false
+    description: "Greet 辅助服务，消费 hello-service 的问候数据"
+
+# 依赖关系（用于影响面分析）
+dependencies:
+  greet-service:
+    calls:
+      - hello-service

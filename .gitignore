@@ -1,0 +1,34 @@
+# Harness Engineering — 渲染目标目录（由 install.sh 生成，不提交）
+.claude/skills/
+.claude/commands/
+.claude/agents/
+.gemini/skills/
+.gemini/commands/
+.gemini/agents/
+.codex/skills/
+.codex/commands/
+.codex/agents/
+.continue/skills/
+.continue/commands/
+.continue/agents/
+
+# CLI 入口文件（由 install.sh 生成，AGENTS.md 是唯一真相源）
+CLAUDE.md
+GEMINI.md
+CODEX.md
+
+# 本地环境配置（不提交，每个开发者自己维护）
+.harness/local.yaml
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+
+# Go
+*.exe
+*.test
+*.out
+vendor/

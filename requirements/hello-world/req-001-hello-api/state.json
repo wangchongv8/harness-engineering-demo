@@ -1,0 +1,60 @@
+{
+  "requirement_id": "req-001-hello-api",
+  "project": "hello-world",
+  "tapd_id": "T00001",
+  "branch": "feature/demo/T00001",
+  "current_stage": 5,
+  "stages": {
+    "1_init": {
+      "status": "completed",
+      "completed_at": "2024-01-15T09:00:00Z",
+      "artifacts": ["requirements/hello-world/req-001-hello-api/"]
+    },
+    "2_definition": {
+      "status": "completed",
+      "completed_at": "2024-01-15T10:00:00Z",
+      "artifacts": ["requirements/hello-world/req-001-hello-api/requirement.md"]
+    },
+    "3_design": {
+      "status": "completed",
+      "completed_at": "2024-01-15T11:30:00Z",
+      "artifacts": ["requirements/hello-world/req-001-hello-api/design.md"]
+    },
+    "4_implementation": {
+      "status": "completed",
+      "completed_at": "2024-01-15T15:00:00Z",
+      "artifacts": [
+        "business/hello-service/",
+        "business/greet-service/"
+      ]
+    },
+    "5_delivery": {
+      "status": "completed",
+      "completed_at": "2024-01-15T16:00:00Z",
+      "artifacts": []
+    }
+  },
+  "gates": {
+    "requirement_review": {
+      "file": "gates/requirement-review.md",
+      "status": "PASS",
+      "completed_at": "2024-01-15T10:00:00Z"
+    },
+    "design_review": {
+      "file": "gates/design-review.md",
+      "status": "PASS",
+      "completed_at": "2024-01-15T11:30:00Z"
+    },
+    "dev_entry": {
+      "file": null,
+      "status": "PASS",
+      "completed_at": "2024-01-15T14:00:00Z"
+    },
+    "service_repo_check": {
+      "file": null,
+      "status": "PASS",
+      "completed_at": "2024-01-15T14:00:00Z"
+    }
+  },
+  "debt": []
+}

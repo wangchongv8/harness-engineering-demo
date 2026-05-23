@@ -1,0 +1,22 @@
+{
+  "requirement_id": "req-001-hello-api",
+  "features": [
+    {
+      "id": "F001",
+      "name": "hello-endpoint",
+      "service": "hello-service",
+      "files": ["business/hello-service/main.go", "business/hello-service/handler.go"],
+      "description": "GET /hello 端点，返回问候消息",
+      "acceptance": "curl localhost:8080/hello → 200 + JSON"
+    },
+    {
+      "id": "F002",
+      "name": "greet-endpoint",
+      "service": "greet-service",
+      "files": ["business/greet-service/main.go", "business/greet-service/handler.go"],
+      "description": "GET /greet 端点，调用 hello-service 后包装返回",
+      "depends_on": ["F001"],
+      "acceptance": "curl localhost:8081/greet → 200 + JSON"
+    }
+  ]
+}
